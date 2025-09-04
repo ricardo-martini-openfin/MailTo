@@ -1,0 +1,216 @@
+{
+    "runtime": {
+        "arguments": "--no-sandbox",
+        "version": "stable"
+    },
+    "shortcut": {
+        "company": "OpenFin",
+        "description": "Platform app seed local",
+        "icon": "https://openfin.github.io/golden-prototype/favicon.ico",
+        "name": "No-error",
+        "target": [
+            "desktop"
+        ]
+    },
+    "platform": {
+        "name": "foo",
+        "uuid": "platform-uuid",
+        "autoShow": false,
+        "defaultCentered": true,
+        "enableAppLogging": true,
+        "logManagement": {
+            "enabled": true
+        },
+        "frame": true,
+        "taskbarIconGroup": "test",
+        "applicationIcon": "https://openfin.github.io/golden-prototype/favicon.ico",
+        "defaultDomainSettings": {
+            "rules": [
+                {
+                    "match": [
+                        "<all_urls>"
+                    ],
+                    "options": {
+                        "downloadSettings": {
+                            "rules": [
+                                {
+                                    "match": [
+                                        "*://*/*/*/*/*.xlsm"
+                                    ],
+                                    "behavior": "no-prompt"
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        "enableBeforeUnload": true,
+        "contextMenu": true,
+        "permissions": {
+            "ExternalWindow": {
+              "wrap": true
+            },
+            "Application": {
+                "getFileDownloadLocation": true,
+                "setFileDownloadLocation": true
+            },
+            "System": {
+              "getAllExternalWindows": true,
+              "openUrlWithBrowser": {
+                "enabled": true,
+                "protocols": ["mailto"]
+              },
+              "launchExternalProcess": true,
+              "readRegistryValue": false,
+              "terminateExternalProcess": true
+            },
+            "webAPIs": ["notifications", "audio", "video", "clipboard-sanitized-write", "fullscreen"]
+          },
+        "defaultWindowOptions": {
+            "url": "http://localhost:5555/platform-window.html",
+            "taskbarIconGroup": "test",
+            "defaultCentered": true,
+            "frame": false,
+            "permissions": {
+                "ExternalWindow": {
+                  "wrap": true
+                }, "Application": {
+                    "getFileDownloadLocation": true,
+                    "setFileDownloadLocation": true
+                },
+                "System": {
+                  "getAllExternalWindows": true,
+                  "openUrlWithBrowser": {
+                    "enabled": true,
+                    "protocols": ["mailto"]
+                  },
+                  "launchExternalProcess": true,
+                  "readRegistryValue": false,
+                  "terminateExternalProcess": true
+                },
+                "webAPIs": ["notifications", "audio", "video", "clipboard-sanitized-write", "fullscreen"]
+              },
+            "contextMenuSettings": {
+                "reload": false,
+                "devtools": false,
+                "enable": false
+            },
+            "viewVisibility": {
+                "showViewsOnTabDrag": {
+                    "enabled": true
+                },
+                "showViewsOnSplitterDrag": {
+                    "enabled": true
+                },
+                "showViewsOnWindowResize": {
+                    "enabled": true,
+                    "paintIntervalMs": 10
+                }
+            },
+            "defaultWidth": 700,
+            "defaultLeft": 3000,
+            "defaultHeight": 810,
+            "contextMenu": true,
+            "contextMenuSettings": {
+                "enabled": true,
+                "devtools": true
+            },
+            "backgroundThrottling": true,
+            "experimental": {
+                "analytics": true
+            }
+        },
+        "defaultViewOptions": {
+            "name": "intent-view",
+            "accelerator": {
+                "zoom": true
+            },
+            "contextMenuOptions": {
+                "enabled": true,
+                "template": [
+                    "navigateForward",
+                    "navigateBack",
+                    "inspect"
+                ]
+            },
+            "permissions": {
+                "ExternalWindow": {
+                  "wrap": true
+                },
+                "Application": {
+                    "getFileDownloadLocation": true,
+                    "setFileDownloadLocation": true
+                },
+                "System": {
+                  "getAllExternalWindows": true,
+                  "openUrlWithBrowser": {
+                    "enabled": true,
+                    "protocols": ["mailto"]
+                  },
+                  "launchExternalProcess": true,
+                  "readRegistryValue": false,
+                  "terminateExternalProcess": true
+                },
+             "webAPIs": ["notifications", "audio", "video", "clipboard-sanitized-write", "fullscreen"]
+              }
+            ,
+            "experimental": {
+                "childWindows": true,
+                "analytics": true
+            },
+            "contextMenuSettings": {
+                "enabled": true
+            }
+        },
+        "commands": [
+            {
+                "command": "stack.nextTab",
+                "keys": "Ctrl+Tab"
+            }
+        ]
+    },
+    "snapshot": {
+        "windows": [
+            {
+                "name": "foo",
+                "layout": {
+                    "settings": {
+                        "preventDragOut": false,
+                        "hasHeaders": true,
+                        "showPopoutIcon": true,
+                        "isClosable": true
+                    },
+                    "dimensions": {
+                        "minItemWidth": 200
+                    },
+                    "content": [
+                        {
+                            "type": "stack",
+                            "content": [
+                                {
+                                    "type": "component",
+                                    "componentName": "view",
+                                    "componentState": {
+                                        "name": "view151",
+                                        "url": "http://localhost:5555/mail.html",
+                                        "isClosable": true
+                                    }
+                                },
+                                {
+                                    "type": "component",
+                                    "componentName": "view",
+                                    "componentState": {
+                                        "name": "view152",
+                                        "url": "http://google.com",
+                                        "isClosable": true
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

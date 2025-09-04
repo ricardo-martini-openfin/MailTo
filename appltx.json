@@ -1,0 +1,71 @@
+{
+    "splashScreenImage": "https://uat-next.ltxtrading.com/assets/splashscreen.png",
+    "devtools_port": 9090,
+    "startup_app": {
+        "name": "LTX-Trading",
+        "description": "LTX Trading",
+        "url": "https://uat-next.ltxtrading.com",
+        "icon": "https://uat-next.ltxtrading.com/favicon.ico",
+        "uuid": "LTXTrading-trading_uat-next",
+        "autoShow": true,
+        "showTaskbarIcon": true,
+        "frame": false,
+        "resizable": false,
+        "defaultWidth": 200,
+        "defaultHeight": 299,
+        "saveWindowState": false,
+        "defaultCentered": true,
+        "alwaysOnTop": false,
+        "backgroundColor": "#2e383f",
+        "loadErrorMessage": "System is not available at the moment. Please contact support@ltxtrading.com for any questions.",
+        "permissions": {
+            "ExternalWindow": {
+                "wrap": true
+            },
+            "System": {
+                "getAllExternalWindows": true,
+                "openUrlWithBrowser": {
+                    "enabled": true,
+                    "protocols": [
+                        "mailto"
+                    ]
+                },
+                "launchExternalProcess": true,
+                "readRegistryValue": false,
+                "terminateExternalProcess": true
+            },
+            "webAPIs": [
+                {
+                    "api": "openExternal",
+                    "enabled": true,
+                    "protocols": [
+                        "mailto"
+                    ]
+                }
+            ]
+        }
+    },
+    "runtime": {
+        "arguments": "--security-realm=ltx",
+        "fallbackVersion": "17.85.53.10",
+        "version": "40.130.101.1"
+    },
+    "shortcut": {
+        "company": "LTX",
+        "description": "LTX",
+        "name": "LTX UAT-AWS",
+        "icon": "https://uat-next.ltxtrading.com/favicon.ico",
+        "target": [
+            "start-menu",
+            "desktop",
+            "automatic-start-up"
+        ]
+    },
+    "supportInformation": {
+        "company": "LTX",
+        "product": "LTX Trading",
+        "email": "support@ltxtrading.com",
+        "forwardErrorReports": true
+    },
+    "licenseKey": "ce02293f-bb80-4aa4-849f-2366757caad5"
+}

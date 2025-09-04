@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>iframe</title>
+    <script>
+
+        function loadIframe(){
+
+            var url = document.getElementById('myUrl').value;
+
+            document.getElementById('myIframe').src = url;
+
+        }
+
+    </script>
+</head>
+
+<body>
+
+<input type="text" id="myUrl" value="https://www.openfin.co" style="width:600px;">&nbsp;<input type="button" value="Go" onClick="loadIframe();">
+
+<br><br>
+
+<iframe id="myIframe" style="width:800px;height:600px;"></iframe>
+
+</body>
+
+</html>

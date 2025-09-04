@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You've got Mail</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="styles\frame-styles.css" />
+    </style>
+</head>
+
+<body>
+
+    <button id =  onclick="launchApp()">Fins</button>
+    <button onclick="createApp()">MS</button>
+    <button onclick="winOpen()">Email Button</button>
+    <button <button onClick="windowCreateOrBringToFront()">Window</button>
+    <button onClick="closeWin()">Close Window</button>
+    <input value="Open Note Pad" type="button" onclick="openNote()" />
+
+    <input value="Copy to clipboard" type="button" onclick="copyToClipBoard()" />
+
+    <a href="mailto://ricardo.martini@openfin.co">Email Us</a> | <a href="#"
+        onClick="fin.System.openUrlWithBrowser('mailto://ricardo.martini@openfin.co?body=Lorem ipsum dolor sit amet, consectetuer advulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a,   et, tempor et, pretium in, sapien. Donec venenatis vulputat DD Nunc nulla. Fusce risus nisl, viverra et, tempor et, pretium in, sapien. Donec venenatis vulputa DD Nunc nulla. Fusce risus ni1234qwertymnbvcxzlk');">Email
+        2</a>
+<button onclick="openFullscreen();">Open Video in Fullscreen Mode</button>
+<p><strong>Tip:</strong> Press the "Esc" key to exit full screen.</p>
+
+<video src="Jellyfish.webm" width= 300px controls id="myvideo">
+</video>
+
+<script>
+/* Get the element you want displayed in fullscreen */ 
+let elem = document.getElementById("myvideo");
+
+/* Function to open fullscreen mode */
+function openFullscreen() {
+  if (elem.requestFullscreen) {
+    elem.requestFullscreen();
+  } else if (elem.webkitRequestFullscreen) { /* Safari */
+    elem.webkitRequestFullscreen();
+  } else if (elem.msRequestFullscreen) { /* IE11 */
+    elem.msRequestFullscreen();
+  }
+}
+
+
+
+        // let printWindow = $('#printWindow')[0].contentWindow;
+
+        // let printWindow = document.querySelector("iframe").contentWindow;
+        // let printDocument = printWindow.document;
+        // printDocument.write('<span style="font-family: "Orbitron", sans-serif"><p><b>This text is Bold</b></p><p><i>This text is italic</i></p></span>'); //html string to be printed
+        // printDocument.close();
+        // window.setTimeout(function(){
+        //     printWindow.focus();
+        //     printWindow.print();
+        // }, 100);
+
+        const winOpen = () => { const win = window.open("mailto://ricardo.martini@openfin.co?subject=Problem Report from x&body=Please describe your issue", '_blank'); setTimeout(() => win?.close()) }
+
+
+        const windowCreateOrBringToFront = async () => {
+            const app = fin.Application.getCurrentSync()
+            const windows = await app.getChildWindows()
+            if (windows.length === 1) {
+                const winOption = {
+                    name: 'Sample Window',
+                    uuid: "platform-uuid",
+                    experimental: {
+                        showFavicon: true,
+
+                    },
+                    defaultHeight: 260,
+                    defaultWidth: 785,
+                    maximizable: false,
+                    defaultCentered: true,
+                    saveWindowState: false,
+                    alwaysOnTop: false,
+                    url: "https://www.google.com",
+                    frame: true,
+                    autoShow: true,
+                    title: 'Sample Window',
+                    waitForPageLoad: true,
+                };
+                await fin.Platform.getCurrentSync().createWindow(winOption);
+            }
+            else {
+
+                const win = fin.Window.wrapSync({ uuid: "platform-uuid", name: "Sample Window" })
+                const state = await win.getState()
+                if (state === "minimized") {
+                    await win.restore()
+                }
+
+                await win.bringToFront()
+
+            }
+        }
+
+        const openNote = async () => {
+            const paths = [
+                'notepad'
+                // 'notepad.exe',
+                // 'C:\\Windows\\notepad.exe',
+                // 'C:\\Windows\\System32\\notepad.exe'
+            ]
+
+            paths.forEach((p) => {
+                try {
+                    fin.System.launchExternalProcess({ path: p })
+                } catch (e) {
+                    console.error(e)
+                }
+            })
+        };
+        const createApp = async () => {
+            const platform = fin.Platform.getCurrentSync();
+            platform.createWindow({
+                layout: {
+                    content: [
+                        {
+                            type: 'stack',
+                            content: [
+                                {
+                                    type: 'component',
+                                    componentName: 'view',
+                                    componentState: {
+                                        name: 'test_view_1',
+                                        url: 'https://cdn.openfin.co/docs/javascript/canary/Platform.html'
+                                    }
+                                },
+                                {
+                                    type: 'component',
+                                    componentName: 'view',
+                                    componentState: {
+                                        name: 'test_view_2',
+                                        url: 'https://cdn.openfin.co/docs/javascript/canary/Platform.html'
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }).then(console.log);
+        }
+        const copyToClipBoard = async () => {
+            await navigator.clipboard.writeText("Hello")
+            console.log("copied")
+        }
+    </script>
+
+</body>
+
+</html>

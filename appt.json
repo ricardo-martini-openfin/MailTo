@@ -1,0 +1,277 @@
+{
+    "runtime": {
+        "arguments": "--v=1 --no-sandbox",
+        "version": "38.126.83.79"
+    },
+    "licenseKey": "64605fac-add3-48a0-8710-64b38e96a2dd",
+    "supportInformation": {
+        "company": "test",
+        "email": "mail@mail.com",
+        "product": "test"
+    },
+    "offlineAccess": false,
+    "shortcut": {
+        "company": "OpenFin",
+        "description": "restart test",
+        "icon": "https://openfin.github.io/golden-prototype/favicon.ico",
+        "name": "40-not-closing",
+        "force": true,
+        "target": [
+            "desktop"
+        ]
+    },
+    "platform": {
+        "name": "foo",
+        "enableBeforeUnload": true,
+        "alwaysOnTop": false,
+        "uuid": "test-app",
+        "icon":"http://localhost:5555/star.ico",
+        "accelerator": {
+            "zoom": true
+        },
+        "enableAppLogging": true,
+        "logManagement": {
+            "enabled": true,
+            "encryptionKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxgwkcjRyJlC8kqcUEFKgX+krQBzi7Vq8wppBmIdGRZw1u89z33PfgzPbls8PoOvR7y5e21RgDMCWQA82iIPl0S0EVuTh2KaAd+t/H5uad/P+7WWKOzPBLXGJ8F3wh+DArblDEwe4E4QTYqBgVK3w7+ImI2T+AwGN900jM73uE2D5qUlGMgbtejEd+QF990hoPGP9wc4Uwx2Unn6354eTZQCJmJFQ5lQRFKGrWvP+k3/2Z7rrYvuuA/0uadqWuiJYVlMDrtcWgEfO7JWIl0zMi8g63OkewnSqV8m2JJxyCN1YVUBHvKkLxBne5nAAxKC/Ud3DlOtLLTm1VevcM4P7YQIDAQAB"
+        },
+        "processAffinity": "test",
+        "applicationIcon": "https://openfin.github.io/golden-prototype/favicon.ico",
+        "autoShow": false,
+        "contextMenu": true,
+        "providerUrl": "http://localhost:5555/provider.html",
+        "permissions": {
+            "ExternalWindow": {
+                "wrap": true
+            },
+            "webAPIs": [
+                "clipboard-sanitized-write",
+                "clipboard-read",
+                "audio",
+                "video",
+                {
+                    "api": "openExternal",
+                    "enabled": true,
+                    "protocols": [
+                        "mailto"
+                    ]
+                }
+            ],
+            "System": {
+                "getAllExternalWindows": true,
+                "getOSInfo": true,
+                "openUrlWithBrowser": {
+                    "enabled": true,
+                    "protocols": [
+                        "mailto"
+                    ]
+                },
+                "launchExternalProcess": {
+                    "enabled": true,
+                    "downloads": {
+                        "enabled": true
+                    },
+                    "assets": {
+                        "enabled": true
+                    },
+                    "executables": {
+                        "enabled": true
+                    }
+                },
+                "downloadAsset": true,
+                "readRegistryValue": false,
+                "terminateExternalProcess": true
+            }
+        },
+        "defaultWindowOptions": {
+            "url": "http://localhost:5555/platform-window.html",
+            "frame": false,
+            "alwaysOnTop": false,
+            "transparent": true,
+            "taskbarIconGroup": "test",
+            "icon": "http://localhost:5555/star.ico",
+            "backgroundThrottling": false,
+            "permissions": {
+                "ExternalWindow": {
+                    "wrap": true
+                },
+                "webAPIs": [
+                    "clipboard-sanitized-write",
+                    "clipboard-read",
+                    "video",
+                    "audio",
+                    {
+                        "api": "openExternal",
+                        "enabled": true,
+                        "protocols": [
+                            "mailto"
+                        ]
+                    }
+                ],
+                "System": {
+                    "getAllExternalWindows": true,
+                    "getOSInfo": true,
+                    "openUrlWithBrowser": {
+                        "enabled": true,
+                        "protocols": [
+                            "mailto"
+                        ]
+                    },
+                    "launchExternalProcess": {
+                        "enabled": true,
+                        "downloads": {
+                            "enabled": true
+                        },
+                        "assets": {
+                            "enabled": true
+                        },
+                        "executables": {
+                            "enabled": true
+                        }
+                    },
+                    "downloadAsset": true,
+                    "readRegistryValue": false,
+                    "terminateExternalProcess": true
+                }
+            },
+            "smallWindow": true,
+            "experimental": {
+                "childWindows": true,
+                "analytics": true
+            },
+            "viewVisibility": {
+                "showViewsOnTabDrag": {
+                    "enabled": true
+                },
+                "showViewsOnSplitterDrag": {
+                    "enabled": true
+                },
+                "showViewsOnWindowResize": {
+                    "enabled": true,
+                    "paintIntervalMs": 10
+                }
+            },
+            "defaultWidth": 0,
+            "defaultLeft": 0,
+            "defaultHeight": 810,
+            "minWidth": 700,
+            "contextMenu": true,
+            "contextMenuSettings": {
+                "enabled": true,
+                "devtools": true
+            }
+        },
+        "defaultViewOptions": {
+            "name": "intent-view",
+            "zoomLevel": -1,
+            "cornerRounding": {
+                "height":30,
+                "width": 20
+            },
+            "api": {
+                "iframe": {
+                    "crossOriginInjection": true
+                }
+            },
+            "fdc3InteropApi": 1.2,
+            "accelerator": {
+                "zoom": true
+            },
+            "contextMenuOptions": {
+                "enabled": true,
+                "template": [
+                    "navigateForward",
+                    "navigateBack",
+                    "inspect", 
+                    "reload"
+                ]
+            },
+            "permissions": {
+                "ExternalWindow": {
+                    "wrap": true
+                },
+                "webAPIs": [
+                    "clipboard-sanitized-write",
+                    "clipboard-read",
+                    "audio",
+                    "video",
+                    {
+                        "api": "openExternal",
+                        "enabled": true,
+                        "protocols": [
+                            "mailto"
+                        ]
+                    }
+                ],
+                "System": {
+                    "getAllExternalWindows": true,
+                    "getOSInfo": true,
+                    "openUrlWithBrowser": {
+                        "enabled": true,
+                        "protocols": [
+                            "mailto"
+                        ]
+                    },
+                    "launchExternalProcess": {
+                        "enabled": true,
+                        "downloads": {
+                            "enabled": true
+                        },
+                        "assets": {
+                            "enabled": true
+                        },
+                        "executables": {
+                            "enabled": true
+                        }
+                    },
+                    "downloadAsset": true,
+                    "readRegistryValue": false,
+                    "terminateExternalProcess": true
+                }
+            },
+            "contextMenuSettings": {
+                "enabled": true
+            }
+        },
+        "commands": [
+            {
+                "command": "stack.nextTab",
+                "keys": "Ctrl+Tab"
+            }
+        ]
+    },
+    "snapshot": {
+        "windows": [
+            {
+                "name": "foo",
+                "processAffinity": "test",
+                "layout": {
+                    "settings": {
+                        "preventDragOut": false,
+                        "hasHeaders": true,
+                        "showPopoutIcon": true,
+                        "isClosable": true
+                    },
+                    "dimensions": {
+                        "minItemWidth": 200
+                    },
+                    "content": [
+                        {
+                            "type": "row",
+                            "content": [
+                                {
+                                    "type": "component",
+                                    "componentName": "view",
+                                    "componentState": {
+                                        "name": "view151",
+                                        "url": "http://localhost:5555/iframe.html",
+                                        "isClosable": true
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

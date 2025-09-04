@@ -1,0 +1,23 @@
+{
+    "logUpload": {
+        "endpoint": "http://localhost:5555/api/upload",
+        "manifests": [],
+        "logs": [
+            "debug",
+            "app",
+            "rvm"
+        ],
+        "ui": {
+            "title": "Log Uploader for Here",
+            "icon": "https://www.here.io/favicon.ico",
+            "header": "Here.io",
+            "description": "Log Uploader test",
+            "email": "support@here.io",
+            "website": "https://here.io",
+            "webisteDescription": "The Here Website"
+        }
+    },
+    "runtime": {
+        "version": "40.130.101.1"
+    }
+}
